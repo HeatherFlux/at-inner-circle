@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Rust / WASM
+target/
+packages/crypto/pkg/
+**/*.rs.bk
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

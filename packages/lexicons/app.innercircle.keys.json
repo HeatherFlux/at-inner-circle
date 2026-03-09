@@ -1,0 +1,25 @@
+{
+  "lexicon": 1,
+  "id": "app.innercircle.keys",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "User's X25519 encryption public key for Inner Circle",
+      "key": "literal:self",
+      "record": {
+        "type": "object",
+        "required": ["publicKey", "createdAt"],
+        "properties": {
+          "publicKey": {
+            "type": "string",
+            "description": "Base64-encoded X25519 public key"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  }
+}

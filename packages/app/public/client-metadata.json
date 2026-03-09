@@ -1,0 +1,12 @@
+{
+  "client_id": "https://at-inner-circle.example.com/client-metadata.json",
+  "client_name": "AT Inner Circle",
+  "client_uri": "https://at-inner-circle.example.com",
+  "redirect_uris": ["https://at-inner-circle.example.com/oauth/callback"],
+  "scope": "atproto transition:generic",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "web",
+  "dpop_bound_access_tokens": true
+}

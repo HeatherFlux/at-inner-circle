@@ -1,0 +1,30 @@
+{
+  "lexicon": 1,
+  "id": "app.innercircle.subscription.request",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Subscription request from a potential subscriber to a broadcaster",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["broadcasterDid", "subscriberPublicKey", "createdAt"],
+        "properties": {
+          "broadcasterDid": {
+            "type": "string",
+            "format": "did",
+            "description": "DID of the broadcaster being subscribed to"
+          },
+          "subscriberPublicKey": {
+            "type": "string",
+            "description": "Base64-encoded X25519 public key of the subscriber"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  }
+}

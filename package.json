@@ -1,0 +1,17 @@
+{
+  "name": "at-inner-circle",
+  "private": true,
+  "scripts": {
+    "build:crypto": "cd packages/crypto && ./build.sh",
+    "build:app": "pnpm --filter @at-inner-circle/app build",
+    "build": "pnpm build:crypto && pnpm build:app",
+    "dev": "pnpm --filter @at-inner-circle/app dev",
+    "typecheck": "pnpm --filter @at-inner-circle/app typecheck",
+    "lint": "pnpm --filter @at-inner-circle/app lint",
+    "test:crypto": "cd packages/crypto && wasm-pack test --headless --chrome",
+    "test": "pnpm test:crypto"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

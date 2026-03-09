@@ -1,0 +1,29 @@
+{
+  "lexicon": 1,
+  "id": "app.innercircle.broadcast.epoch",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Epoch metadata for key rotation",
+      "key": "tid",
+      "record": {
+        "type": "object",
+        "required": ["generation", "broadcasterPublicKey", "createdAt"],
+        "properties": {
+          "generation": {
+            "type": "integer",
+            "description": "Monotonically increasing epoch generation number"
+          },
+          "broadcasterPublicKey": {
+            "type": "string",
+            "description": "Base64-encoded X25519 public key of the broadcaster for this epoch"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  }
+}

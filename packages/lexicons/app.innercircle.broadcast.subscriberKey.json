@@ -1,0 +1,39 @@
+{
+  "lexicon": 1,
+  "id": "app.innercircle.broadcast.subscriberKey",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Wrapped epoch key for a specific subscriber",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["subscriberDid", "wrappedKey", "nonce", "epochUri", "createdAt"],
+        "properties": {
+          "subscriberDid": {
+            "type": "string",
+            "format": "did",
+            "description": "DID of the subscriber this key is wrapped for"
+          },
+          "wrappedKey": {
+            "type": "string",
+            "description": "Base64-encoded wrapped epoch content key"
+          },
+          "nonce": {
+            "type": "string",
+            "description": "Base64-encoded 12-byte nonce used for wrapping"
+          },
+          "epochUri": {
+            "type": "string",
+            "format": "at-uri",
+            "description": "AT URI of the epoch this wrapped key belongs to"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  }
+}
